@@ -1,6 +1,10 @@
 import os
 import sys
+import logging
 from dotenv import load_dotenv
+
+
+logger = logging.getLogger(__name__)
 
 LIBRARY_STAT_INF_IDS = [
     "000040038489",  # 86 図書の貸出業務等 R3
